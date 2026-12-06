@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "verified": true,
+  "last_verified": "2026-11-28",
+  "site": "https://flow.google.com",
+  "selectors": {
+    "prompt_input": [
+      "[role='textbox'][aria-label*='创作']",
+      "[role='textbox'][aria-label*='更改']",
+      "[role='textbox'][aria-label*='change' i]",
+      "div.ProseMirror[role='textbox']",
+      "[role='textbox'][aria-label*='描述']",
+      "[role='textbox'][contenteditable='true']",
+      "div[role='textbox']",
+      "textarea[placeholder*='描述']",
+      "textarea[placeholder*='Describe']",
+      "textarea[placeholder*='prompt' i]",
+      "textarea",
+      "[contenteditable='true']"
+    ],
+    "edit_page_prompt_input": [
+      "[role='textbox'][aria-label*='更改']",
+      "[role='textbox'][aria-label*='change' i]",
+      "div.ProseMirror[role='textbox']"
+    ],
+    "flow_agent_toggle": [
+      "button[aria-label='Flow 智能体']",
+      "button[aria-label*='Flow Agent' i]"
+    ],
+    "rename_collection_input": [
+      "input[aria-label='重命名列表项']",
+      "input[aria-label*='Rename' i]"
+    ],
+    "completed_tile_img": [
+      "img[src*='/asb/']",
+      "img[alt*='显示用户图片']",
+      "img[data-media-id]"
+    ],
+    "collection_tile_img": [
+      "img[data-media-id]"
+    ],
+    "generate_button": [
+      "button[type='submit'][aria-label*='开始生成']",
+      "button[aria-label*='开始生成']",
+      "button[aria-label*='创建']",
+      "button[aria-label*='生成']",
+      "button[aria-label*='Create' i]",
+      "button[aria-label*='Generate' i]",
+      "button[type='submit']"
+    ],
+    "reference_upload_input": [
+      "input[type='file'][accept*='image']",
+      "input[type='file']"
+    ],
+    "add_media_button": [
+      "button[aria-label*='在提示框中添加素材']",
+      "button[aria-label*='添加媒体菜单']"
+    ],
+    "collection_links": [
+      "a[href*='/collection/']"
+    ],
+    "new_collection_button": [
+      "button[aria-label*='创建集合']",
+      "button[aria-label*='新建合集']",
+      "button[aria-label*='Create collection' i]",
+      "button[aria-label*='New collection' i]"
+    ]
+  },
+  "text_fallbacks": {
+    "generate_button": [
+      "开始生成",
+      "创建",
+      "生成",
+      "Create",
+      "Generate",
+      "arrow_forward",
+      "send"
+    ],
+    "new_collection_button": [
+      "创建集合",
+      "新建合集",
+      "New collection",
+      "Create collection"
+    ]
+  }
+}

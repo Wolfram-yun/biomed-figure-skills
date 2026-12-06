@@ -1,0 +1,11 @@
+{
+  "name": "biomed-figure-skills",
+  "displayName": "Biomedical Mechanism Figure & Vectorization Skills",
+  "description": "End-to-end biomedical mechanism illustration suite: structured prompt patching & QA (fig-design-workflow), Google Flow CDP batch dispatching (fig-gflow-prompt), Obsidian figure hub & HTML gallery sync (fig-obsidian-sync), and 4x topological purification to uniform-stroke SVG/AI vectorization (fig-bio-vectorize).",
+  "suggestedPrompts": [
+    "Use fig-design-workflow to audit this mechanism diagram and assemble a v2 prompt patch",
+    "Use fig-gflow-prompt to batch-dispatch prompts to Google Flow via local Chrome CDP",
+    "Use fig-obsidian-sync to scan my prompt registry and refresh the side-by-side HTML viewer",
+    "Use fig-bio-vectorize to purify and convert these biomedical icons into 1.65 pt uniform-stroke SVG/AI vectors"
+  ]
+}
