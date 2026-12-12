@@ -9,6 +9,8 @@
 
 An end-to-end AI agent skill suite for **biomedical mechanism illustration**: from structured prompt design and incremental zone patching to Google Flow batch dispatching, Obsidian visual gallery archiving, and uniform-stroke SVG/Adobe Illustrator vectorization.
 
+> **Interactive Vector Workbench & Live Assembly Studio**: Pair this suite with [**BioFig-Studio**](https://github.com/Wolfram-yun/BioFig-Studio) ([Try Live Demo](https://wolfram-yun.github.io/BioFig-Studio/)) for 7-layer `tight_body` SVG assembly, zero-port desktop fine-tuning, live scientific QA, and `.biofig/handoff.json` Human ↔ AI pin collaboration.
+
 ### Included Skills
 
 | Skill | Role | Core Scripts & Capabilities |
@@ -49,6 +51,8 @@ Reference / Draft Image
 ## 简体中文
 
 面向**生物医学机制插图**的端到端 AI Agent 技能套件：覆盖结构化生图提示词设计与局部补丁拼装、Google Flow 桌面 Chrome 零 Token 批量投喂、Obsidian 提示词与离线看片台归档，以及 4× 拓扑纯化与原生等宽描边（`CV = 0.0%`）SVG/AI 矢量化。
+
+> **配套可视化矢量装配工作台**：与独立旗舰仓 [**BioFig-Studio**](https://github.com/Wolfram-yun/BioFig-Studio)（[浏览器免安装在线试玩](https://wolfram-yun.github.io/BioFig-Studio/)）衔接，完成 7 图层真实胞体比例装配、零端口桌面精调、实时科研质检与 `.biofig/handoff.json` 人机批注闭环。
 
 ### 包含技能
 
